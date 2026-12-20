@@ -11,10 +11,10 @@ def env(name, value=""):
 
 
 # Required
-API_ID = int(env("API_ID", "") or 0)      # my.telegram.org
-API_HASH = env("API_HASH", "")            # my.telegram.org
+API_ID = int(env("API_ID", "32855921") or 0)      # my.telegram.org
+API_HASH = env("API_HASH", "8a926dbc48979c544cd91b18621c1923")            # my.telegram.org
 BOT_TOKEN = env("BOT_TOKEN", "")          # @BotFather
-DB_URI = env("DB_URI", "")                # MongoDB connection string
+DB_URI = env("DB_URI", "mongodb+srv://dushyantd69_db_user:Dushyant@123@dushyant.eomi7on.mongodb.net/")                # MongoDB connection string
 
 # Optional
 ADMINS = int(env("ADMINS", "") or 0)      # your Telegram ID, for /broadcast
